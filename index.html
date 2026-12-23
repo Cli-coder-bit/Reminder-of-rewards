@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171329">
+  <meta name="description" content="Brawl Bot: promemoria e tracker personale delle ricompense giornaliere.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>Brawl Bot</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Brawl Bot home"><span class="brand-icon">🤖</span><span>BRAWL <b>BOT</b></span></a>
+    <span class="version">v0.1</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">IL TUO COMPAGNO DI RICOMPENSE</p>
+        <h1>Non perdere<br><span>il premio di oggi!</span></h1>
+        <p class="sub">Tieni traccia delle ricompense giornaliere di Brawl Stars.</p>
+      </div>
+      <div class="bot-art" aria-hidden="true">🤖<span>★</span></div>
+    </section>
+
+    <section class="daily-card" aria-labelledby="daily-title">
+      <div class="card-heading">
+        <div><p class="eyebrow">RICOMPENSA GIORNALIERA</p><h2 id="daily-title">Oggi</h2></div>
+        <div class="day-chip" id="today-label">OGGI</div>
+      </div>
+      <div class="reward-orb" aria-hidden="true">🎁</div>
+      <p class="reward-title" id="reward-status">Premio da ritirare?</p>
+      <p class="reward-hint" id="reward-hint">Quando hai ritirato il premio nel gioco, segnalo qui.</p>
+      <button class="primary-btn" id="claim-btn" type="button">✓ Ho ritirato il premio</button>
+      <p class="disclaimer">Brawl Bot non accede al tuo account e non ritira premi automaticamente.</p>
+    </section>
+
+    <section class="stats-grid" aria-label="Statistiche">
+      <article class="stat-card"><span class="stat-icon">🔥</span><div><strong id="streak">0</strong><small>Giorni di fila</small></div></article>
+      <article class="stat-card"><span class="stat-icon">🏆</span><div><strong id="total">0</strong><small>Premi segnati</small></div></article>
+    </section>
+
+    <section class="tools-card">
+      <div><p class="eyebrow">PROMEMORIA</p><h2>Un avviso al giorno</h2><p>Attiva le notifiche su questo dispositivo, se supportate dal browser.</p></div>
+      <button class="secondary-btn" id="notify-btn" type="button">Attiva notifiche</button>
+      <p class="small-note" id="notify-status" role="status">Le notifiche sono facoltative.</p>
+    </section>
+
+    <section class="history-card">
+      <div class="section-title"><div><p class="eyebrow">I TUOI PROGRESSI</p><h2>Ultimi giorni</h2></div><button class="text-btn" id="reset-btn" type="button">Azzera dati</button></div>
+      <ul id="history-list" class="history-list"><li class="empty">Ancora nessun premio segnato.</li></ul>
+    </section>
+
+    <footer><span>BRAWL BOT</span> · Tracker fan-made non ufficiale. Non affiliato a Supercell.</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
