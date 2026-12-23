@@ -1,4 +1,4 @@
-# Brawl Bot
+# Reminder of Awards
 
 Tracker fan-made per segnare manualmente le ricompense giornaliere di Brawl Stars.
 
